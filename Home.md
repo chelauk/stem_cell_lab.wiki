@@ -40,3 +40,8 @@ the indexes are taken from:
 http://support.illumina.com/content/dam/illumina-support/documents/documentation/chemistry_documentation/experiment-design/illumina-adapter-sequences_1000000002694-01.pdf
 
 and the logic is that the pattern matches the sample names in that 17 is missing
+
+Correct indices taken from:
+
+https://ethanomics.files.wordpress.com/2012/03/truseq-index-sequenc.pdf
+
