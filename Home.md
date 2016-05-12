@@ -1,4 +1,5 @@
-# Welcome to the Chela James stem_cell_lab
+# Welcome to the stem_cell_lab
+### Chela James
 ## Current Projects:
 
 ### Eli: assay gene expression following knock-down experiments
