@@ -9,3 +9,34 @@ this was the format I used for the samplesheet:
 FCID,Lane,SampleID,SampleRef,Index,Description,Control,Recipe,Operator,SampleProject
 HJVGLBGXX,,ED4_I1_Reh3_scr_1,,ATCACG,,N,,,
 HJVGLBGXX,,ED4_I2_Reh3_19_1,,CGATGT,,N,,,
+
+this failed
+
+so I have repeated it:
+[Data]		
+Index	SampleID	Name
+ATCACG	ED4_I1	ED4_I1_Reh3_scr_1
+CGATGT	ED4_I2	ED4_I2_Reh3_19_1
+TTAGGC	ED4_I3	ED4_I3_Reh3_58_1
+TGACCA	ED4_I4	ED4_I4_Reh3_3-3_1
+ACAGTG	ED4_I5	ED4_I5_Reh3_scr_2
+GCCAAT	ED4_I6	ED4_I6_Reh3_19_2
+CAGATC	ED4_I7	ED4_I7_Reh3_58_2
+ACTTGA	ED4_I8	ED4_I8_Reh3_3-3_2
+GATCAG	ED4_I9	ED4_I9_Reh3_scr_3
+TAGCTT	ED4_I10	ED4_I10_Reh3_19_3
+GGCTAC	ED4_I11	ED4_I11_Reh3_58_3
+CTTGTA	ED4_I12	ED4_I12_Reh3_3-3_3
+AGTCAA	ED4_I13	ED4_I13_RCH3_scr_1
+AGTTCC	ED4_I14	ED4_I14_RCH3_19_1
+ATGTCA	ED4_I15	ED4_I15_RCH3_58_1
+CCGTCC	ED4_I16	ED4_I16_RCH3_s3-3_1
+GTAGAG	ED4_I18	ED4_I18_RCH3_scr_2
+GTCCGC	ED4_I19	ED4_I19_RCH3_19_2
+GTGAAA	ED4_I20	ED4_I20_RCH3_58_2
+GGCCAC	ED4_I21	ED4_I21_RCH3_3-3_2
+
+the indexes are taken from:
+http://support.illumina.com/content/dam/illumina-support/documents/documentation/chemistry_documentation/experiment-design/illumina-adapter-sequences_1000000002694-01.pdf
+
+and the logic is that the pattern matches the sample names in that 17 is missing
