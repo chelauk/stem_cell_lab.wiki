@@ -61,8 +61,8 @@ running kallisto to generate counts
 
 will follow this with analysis by sleuth to investigate differential gene expression
 
-'''
+```
 kallisto quant -i ~/references/homo_transcripts.idx $res_dir/ED4-I2-Reh3-19-1_S2_L001_R1_001.fastq.gz $res_dir/ED4-I2-Reh3-19-1_S2_L001_R2_001.fastq.gz $res_dir/ED4-I2-Reh3-19-1_S2_L002_R1_001.fastq.gz $res_dir/ED4-I2-Reh3-19-1_S2_L002_R2_001.fastq.gz $res_dir/ED4-I2-Reh3-19-1_S2_L003_R1_001.fastq.gz $res_dir/ED4-I2-Reh3-19-1_S2_L003_R2_001.fastq.gz $res_dir/ED4-I2-Reh3-19-1_S2_L004_R1_001.fastq.gz $res_dir/ED4-I2-Reh3-19-1_S2_L004_R2_001.fastq.gz -o ~/projects/stem_cell_lab/eli/results/ED4-I2-Reh3-19
-'''
+```
 
 
