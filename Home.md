@@ -48,3 +48,12 @@ https://ethanomics.files.wordpress.com/2012/03/truseq-index-sequenc.pdf
 
 data has been generated from the bcl files.
 
+Have decided to used kallisto for quantification.
+
+easy install 
+
+transcriptome index generated from here.
+
+http://bio.math.berkeley.edu/kallisto/transcriptomes/
+
+
