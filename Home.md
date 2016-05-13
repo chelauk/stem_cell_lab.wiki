@@ -46,3 +46,5 @@ Correct indices taken from:
 
 https://ethanomics.files.wordpress.com/2012/03/truseq-index-sequenc.pdf
 
+data has been generated from the bcl files.
+
