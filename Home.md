@@ -73,4 +73,5 @@ for i in ${number_list[@]};do echo kallisto quant --bootstrap-samples=100 --thre
 ```
 
 Also need to put data in the RDS space.
+Kallisto is installed on the CS cluster
 
