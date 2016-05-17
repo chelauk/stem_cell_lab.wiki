@@ -67,8 +67,10 @@ kallisto quant -i ~/references/homo_transcripts.idx $res_dir/ED4-I2-Reh3-19-1_S2
 
 I will use sleuth to quantify the kallisto outputs:
 
-The first hurdle was that I needed to bootstrap the counts.  This makes counting much slower so it might be worth trying callisto on legion/computer science cluster
+The first hurdle was that I needed to bootstrap the counts.  This makes counting much slower so it might be worth trying callisto on legion/computer science cluster. I also realised it could be threaded so definitely one for the cluster.
 ```
 for i in ${number_list[@]};do echo kallisto quant --bootstrap-samples=100 --threads=4 index=/home/chela/references/homo_transcripts.idx $(ls /media/chela/1203-1C29/Enver_Transcend_230GB_storage/160407_NB501092_0045_AHJVGLBGXX/Data/Intensities/BaseCalls/ED4-I$i-*) -o /home/chela/projects/stem_cell_lab/eli/results/ED4-I$i-*/kallisto;sleep 20;done
 ```
+
+Also need to put data in the RDS space.
 
