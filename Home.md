@@ -65,4 +65,10 @@ will follow this with analysis by sleuth to investigate differential gene expres
 kallisto quant -i ~/references/homo_transcripts.idx $res_dir/ED4-I2-Reh3-19-1_S2_L001_R1_001.fastq.gz $res_dir/ED4-I2-Reh3-19-1_S2_L001_R2_001.fastq.gz $res_dir/ED4-I2-Reh3-19-1_S2_L002_R1_001.fastq.gz $res_dir/ED4-I2-Reh3-19-1_S2_L002_R2_001.fastq.gz $res_dir/ED4-I2-Reh3-19-1_S2_L003_R1_001.fastq.gz $res_dir/ED4-I2-Reh3-19-1_S2_L003_R2_001.fastq.gz $res_dir/ED4-I2-Reh3-19-1_S2_L004_R1_001.fastq.gz $res_dir/ED4-I2-Reh3-19-1_S2_L004_R2_001.fastq.gz -o ~/projects/stem_cell_lab/eli/results/ED4-I2-Reh3-19
 ```
 
+I will use sleuth to quantify the kallisto outputs:
+
+The first hurdle was that I needed to bootstrap the counts.  This makes counting much slower so it might be worth trying callisto on legion/computer science cluster
+```
+for i in ${number_list[@]};do echo kallisto quant --bootstrap-samples=100 --threads=4 index=/home/chela/references/homo_transcripts.idx $(ls /media/chela/1203-1C29/Enver_Transcend_230GB_storage/160407_NB501092_0045_AHJVGLBGXX/Data/Intensities/BaseCalls/ED4-I$i-*) -o /home/chela/projects/stem_cell_lab/eli/results/ED4-I$i-*/kallisto;sleep 20;done
+```
 
