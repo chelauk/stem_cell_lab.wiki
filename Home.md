@@ -3,6 +3,8 @@
 ## Current Projects:
 
 ### Eli: assay gene expression following knock-down experiments
+##learning:
+reh=cell-line:Organism: Homo sapiens, human  /  Disease: acute lymphocytic leukemia (non-T; non-B)
 Installing BCL to fastq conversion software
 Successfully installed and and ran bcl2fastq however it didn't successfully split the data into samples
 
