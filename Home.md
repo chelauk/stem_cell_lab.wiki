@@ -5,6 +5,7 @@
 ### Eli: assay gene expression following knock-down experiments
 ###learning:
 reh=cell-line:Organism: Homo sapiens, human  /  Disease: acute lymphocytic leukemia (non-T; non-B)
+
 RCH-ACV=established from bone marrow cells taken at relapse of common acute lymphoblastic leukemia (cALL), seven months after diagnosis, from an 8-year-old girl treated with combination chemotherapy
 ###Technical:
 Installing BCL to fastq conversion software
