@@ -81,4 +81,11 @@ Also need to put data in the RDS space.
 Kallisto is installed on the CS cluster
 
 
-Sleuth died while processing the kallisto data.  I will try and use an interactive R session on legion instead
+Sleuth died while processing the kallisto data.  I will try and use an interactive R session on legion instead.
+
+While working on a strategy to use ssh tunnelling/getting more RAM I am going to return to more conventional approaches.
+
+
+STAR
+htseq-count
+DEseq2
