@@ -89,3 +89,8 @@ While working on a strategy to use ssh tunnelling/getting more RAM I am going to
 STAR
 htseq-count
 DEseq2
+
+
+edited a qsub script 4 cores with 8GB each should cover star 30GB requirement?
+
+need to write htseq-count and dseq qsub scripts
