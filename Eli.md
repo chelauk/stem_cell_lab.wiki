@@ -91,3 +91,5 @@ DEseq2
 edited a qsub script 4 cores with 8GB each should cover star 30GB requirement?
 
 need to write htseq-count and dseq qsub scripts
+slightly worried about index because -sjdboverhang is slightly larger (80 instead of 77) but apparently this shouldn't matter too much:
+https://groups.google.com/forum/#!topic/rna-star/h9oh10UlvhI
