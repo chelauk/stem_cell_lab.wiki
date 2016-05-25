@@ -9,3 +9,5 @@ requires installation of ensembl tools and perl modules
 all installed: trying a test run .. getting a segmentation fault.. getting out of my depth but will do a few tests
 
 Still struggling with STAR keep getting segmentation faults.  I am now trying single thread + 32GB memory request
+
+Temporary give up with cs, now trying legion.  Slightly different qsub protocols will edit cs qsub script
