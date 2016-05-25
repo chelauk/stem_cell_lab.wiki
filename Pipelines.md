@@ -3,3 +3,7 @@ Current aims develop RNA-seq pipelines on legion and cs
 Use STAR, TOPHAT/cufflinks and Kallisto
 
 currently installing eHive for pipeline management
+
+requires installation of ensembl tools and perl modules
+
+all installed: trying a test run .. getting a segmentation fault.. getting out of my depth but will do a few tests
