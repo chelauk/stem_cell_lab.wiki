@@ -13,3 +13,8 @@ Still struggling with STAR keep getting segmentation faults.  I am now trying si
 Temporary give up with cs, now trying legion.  Slightly different qsub protocols will edit cs qsub script
 
 Continue to struggle with STAR.. the indices are so big ~30G and the memory requirements are so high 30GB that I am thinking of returning to standard RNA-seq pipeline
+
+
+looking at conventional RNAseq pipeline
+
+![](http://journals.plos.org/ploscompbiol/article/figure/image?download&size=large&id=info:doi/10.1371/journal.pcbi.1004393.g005)
