@@ -11,3 +11,5 @@ all installed: trying a test run .. getting a segmentation fault.. getting out o
 Still struggling with STAR keep getting segmentation faults.  I am now trying single thread + 32GB memory request
 
 Temporary give up with cs, now trying legion.  Slightly different qsub protocols will edit cs qsub script
+
+Continue to struggle with STAR.. the indices are so big ~30G and the memory requirements are so high 30GB that I am thinking of returning to standard RNA-seq pipeline
