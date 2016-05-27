@@ -25,3 +25,8 @@ There are options with regard to RNA-seq analysis:
 ![](https://static-content.springer.com/image/art%3A10.1186%2Fs13059-016-0881-8/MediaObjects/13059_2016_881_Fig2_HTML.gif)
 
 Identifying novel transcripts using the short reads provided by Illumina technology is one of the most challenging tasks in RNA-seq. Short reads rarely span across several splice junctions and thus make it difficult to directly infer all full-length transcripts. In addition, it is difficult to identify transcription start and end sites [21], and tools such as GRIT [22] that incorporate other data such as 5’ ends from CAGE or RAMPAGE typically have a better chance of annotating the major expressed isoforms correctly. [ref](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-0881-8)
+
+I think I need to persist with STAR
+A table of full results is shown at the bottom of the post. These results show that STAR consistently scores the greatest number of correctly assigned reads in these tests while keeping incorrectly assigned reads down below 0.1%. Olego and TopHat2 produce the fewest incorrectly assigned reads, but are quite slow. HISAT will still be very useful when speed and memory footprint are a concern.
+[ref]
+(http://genomespot.blogspot.co.uk/2015/03/hisat-vs-star-vs-tophat2-vs-olego-vs.html)
