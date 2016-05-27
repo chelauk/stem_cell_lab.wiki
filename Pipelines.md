@@ -30,3 +30,8 @@ I think I need to persist with STAR
 A table of full results is shown at the bottom of the post. These results show that STAR consistently scores the greatest number of correctly assigned reads in these tests while keeping incorrectly assigned reads down below 0.1%. Olego and TopHat2 produce the fewest incorrectly assigned reads, but are quite slow. HISAT will still be very useful when speed and memory footprint are a concern.
 [ref]
 (http://genomespot.blogspot.co.uk/2015/03/hisat-vs-star-vs-tophat2-vs-olego-vs.html)
+
+
+With regard to kallisto data it can be imported and used with deseq2 using a tximport
+[link]
+(http://bioconductor.org/packages/release/bioc/html/tximport.html)
