@@ -18,3 +18,8 @@ Continue to struggle with STAR.. the indices are so big ~30G and the memory requ
 looking at conventional RNAseq pipeline
 
 ![](http://journals.plos.org/ploscompbiol/article/figure/image?download&size=large&id=info:doi/10.1371/journal.pcbi.1004393.g005)
+
+
+There are options with regard to RNA-seq analysis:
+
+![](https://static-content.springer.com/image/art%3A10.1186%2Fs13059-016-0881-8/MediaObjects/13059_2016_881_Fig2_HTML.gif)
