@@ -101,3 +101,7 @@ Have run initial analysis showing that the two cell types do separate in to prin
 ![image](https://c2.staticflickr.com/8/7588/26765587424_ddac512b4a_h_d.jpg)
 
 Now I will try analysis on the different treatment groups.
+
+The two cell lines are separated into RCH3 and Reh3
+
+![image](https://c2.staticflickr.com/8/7404/26766751243_89fb6022f9_o_d.jpg)
