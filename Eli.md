@@ -98,4 +98,7 @@ used tximport package in R to import data from kallisto format to DESeq2 (need t
 
 Have run initial analysis showing that the two cell types do separate in to principal components. Interesting that Reh3-3-3 is out on it's own.
 
+
+
+
 Now I will try analysis on the different treatment groups.
