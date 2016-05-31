@@ -96,12 +96,11 @@ https://groups.google.com/forum/#!topic/rna-star/h9oh10UlvhI
 
 used tximport package in R to import data from kallisto format to DESeq2 (need to read up on why it is not directly compatible) 
 
-Have run initial analysis showing that the two cell types do separate in to principal components. Interesting that Reh3-3-3 is out on it's own.
+Have run initial analysis showing that the two cell types do separate in to principal components. Interesting that Reh3-3-1 is out on it's own.
 
 ![image](https://c2.staticflickr.com/8/7588/26765587424_ddac512b4a_h_d.jpg)
 
 Now I will try analysis on the different treatment groups.
 
-The two cell lines are separated into RCH3 and Reh3
-
-![image](https://c2.staticflickr.com/8/7404/26766751243_89fb6022f9_o_d.jpg)
+ Multi-factor designs
+Experiments  with  more  than  one  factor  influencing  the  counts  can  be  analyzed  using  design  formula  that include  the  additional  variables.   By  adding  these  to  the  design,  one  can  control  for  additional  variation  in the counts.  For example, if the condition samples are balanced across experimental batches, by including the batch factor  to  the  design,  one  can  increase  the  sensitivity  for  finnding  differences  due  to condition.  There are multiple ways to analyze experiments when the additional variables are of interest and not just controlling factors (see Section 3.3 on interactions)
