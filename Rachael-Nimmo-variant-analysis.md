@@ -10,7 +10,8 @@ chr15:90,631,837-90,631,839 (IDH2 R172)
 ### IDH1
 chr2:209,113,111-209,113,113 ( IDH1 R132)
 
-Preliminary pipeline
+##Preliminary pipeline
+
 Data transfer
 bwa mem
 gatk mutect2
