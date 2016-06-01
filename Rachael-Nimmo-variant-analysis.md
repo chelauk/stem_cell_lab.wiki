@@ -1,0 +1,11 @@
+# Calling variants from DNA amplicons
+##  It is 96 patient AML samples, indexed using Nextera XT and run on the miSeq
+##  ~500bp amplicons, tiled to overlap and cover the region surrounding miR-142 (around 18kb region I think)
+## We also amplified IDH1 and IDH2 regions to check for the IDH mutations since these samples should all have either IDH1 (R132) or IDH2 mutations (either R140 or R172)
+
+##IDH2
+chr15:90,631,933-90,631,935 ( IDH2 R140)
+chr15:90,631,837-90,631,839 (IDH2 R172)
+
+## IDH1
+chr2:209,113,111-209,113,113 ( IDH1 R132)
