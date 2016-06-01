@@ -24,6 +24,10 @@ editing my ICH variant caller pipeline
 using GATK hg38 resource bundle
 
 
-It looks like Rachels locations are from v37.
+It looks like Rachel's locations are from v37.
 
 Shouldn't be too much trouble to translate them
+
+translated to hg38 and extended by 50
+
+
