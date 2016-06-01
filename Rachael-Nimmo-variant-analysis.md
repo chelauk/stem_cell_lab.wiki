@@ -19,3 +19,7 @@ using cosmic.vcf
 
 (maybe need normal.bam but will work without for now)
 
+editing my ICH variant caller pipeline
+
+using GATK hg38 resource bundle
+
