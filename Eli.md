@@ -104,3 +104,11 @@ Now I will try analysis on the different treatment groups.
 
  Multi-factor designs
 Experiments  with  more  than  one  factor  influencing  the  counts  can  be  analyzed  using  design  formula  that include  the  additional  variables.   By  adding  these  to  the  design,  one  can  control  for  additional  variation  in the counts.  For example, if the condition samples are balanced across experimental batches, by including the batch factor  to  the  design,  one  can  increase  the  sensitivity  for  finnding  differences  due  to condition.  There are multiple ways to analyze experiments when the additional variables are of interest and not just controlling factors (see Section 3.3 on interactions)
+
+2/06/2016
+
+met with eli
+
+will try taking out the outliers
+will analyse the different cells separately
+will see if what ontology patterns come out of the differentially expressed genes
