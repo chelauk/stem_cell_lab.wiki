@@ -30,4 +30,9 @@ Shouldn't be too much trouble to translate them
 
 translated to hg38 and extended by 50
 
+prepared reference for bwa gatk
 
+bwa index
+picard create dict
+samtools index
+fixing my gatk dependency bash script now
