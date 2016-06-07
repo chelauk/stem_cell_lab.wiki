@@ -18,3 +18,9 @@ look at fold changes between the two cell types.
 
 admittedly rough and ready
 
+Next task
+
+look at changes in patterns of transcript expression between the cell types
+
+
+
