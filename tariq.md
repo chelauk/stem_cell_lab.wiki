@@ -24,5 +24,5 @@ look at changes in patterns of transcript expression between the cell types
 
 I am going to use a galaxy pipeline to guide me
 
-
+[galaxy workflow](http://www.myexperiment.org/workflows/4126/versions/1/previews/full)
 
