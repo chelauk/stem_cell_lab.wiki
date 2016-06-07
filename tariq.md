@@ -22,5 +22,7 @@ Next task
 
 look at changes in patterns of transcript expression between the cell types
 
+I am going to use a galaxy pipeline to guide me
+
 
 
