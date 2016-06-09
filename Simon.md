@@ -15,10 +15,10 @@ Please note that 2 samples (AH_1 and AH_7) of the 11 libraries that have been se
 
 ### for quick analysis I will use kallisto
 
-1 JB8_N701_S505
-2 JB8_N702_S505
-3 JB8_N703_S505
-4 JB8_N704_S505
+1. JB8_N701_S505
+2. JB8_N702_S505
+3. JB8_N703_S505
+4. JB8_N704_S505
 
 JB8_N705_S505
 JB8_N706_S505
