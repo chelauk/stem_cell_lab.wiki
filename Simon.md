@@ -74,3 +74,6 @@ Please note that 2 samples (AH_1 and AH_7) of the 11 libraries that have been se
 | 155_repeat | JB8_N709_S507        |                       | SR                   |
 | 151_repeat | JB8_N710_S507        |                       | SR                   |
 | IG_27      | JB8_N703_S503        |                       |                      |
+
+
+## sequence alignment initiated using Simon's data ... Tophat
