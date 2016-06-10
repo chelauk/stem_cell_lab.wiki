@@ -26,3 +26,4 @@ I am going to use a galaxy pipeline to guide me
 
 [galaxy workflow](http://www.myexperiment.org/workflows/4126/versions/1/previews/full)
 
+## Sequence alignment initiated using Tophat of Bernadette's Data
