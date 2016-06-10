@@ -36,3 +36,5 @@ bwa index
 picard create dict
 samtools index
 fixing my gatk dependency bash script now
+
+all bams generated .. mutect having technical issues I will persist
