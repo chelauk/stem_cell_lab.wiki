@@ -38,3 +38,11 @@ samtools index
 fixing my gatk dependency bash script now
 
 all bams generated .. mutect having technical issues I will persist
+
+Solved Mutect2 issues required latest GenomeAnalysisTK and java 1.8.
+
+mounted cluster drive locally to run gatk locally
+
+generated vcfs for all the samples
+
+parsed the vcfs for to generate simple counts annotated with RS 
