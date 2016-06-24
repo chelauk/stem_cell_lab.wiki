@@ -116,3 +116,16 @@ will see if what ontology patterns come out of the differentially expressed gene
 
 looking at REH cell line alone now.  Initial PCA:
 [initial PCa](http://rpubs.com/chelauk/pca_reh)
+
+
+looking at the data, there are inconsistencies.  I will re-run the data using Dapeng's data
+Most RNA-seq folders have the following structure:
+- raw_fastq: an additional copy (but with merged or split files as required) of the FASTQ data
+- processed_fastq: after adapter removal and quality filter. Software: cutadapt 1.8.1 + PRINSEQ-lite 0.20.4
+- fastqc: FastQC analysis on the processed fastq files. Software: FastQC v0.10.1
+- bam: tophat2 alignments (ref: hg19 or mm9) with selection of unique mapping. Software: TopHat v2.0.11
+- cufflink_results: includes the original output from the software, by input file (ref gene models: UCSC hg19 or mm9). Software: cufflinks v2.2.0
+- cufflink: gene expression level results for each input file
+- cufflink_isoform: transcript expression level results for each input file
+- expression_matrix: combined results of expression results (gene, isoforms or both)
+- DEGs: expression comparison with DESeq2. Software: featureCounts from Rsubread + DESeq2 on Legion
