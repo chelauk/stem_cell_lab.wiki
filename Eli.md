@@ -245,6 +245,8 @@ Day 0(48 hrs after transduction)
                                 └─ Nalm_3_58.R2.fastq.gz   
 ```
 
+#### Differential gene experiment design sample 1 vs sample 2
+
 | Sample 1      | Sample 2       |
 |---------------|----------------|
 | Reh-scrambled | Reh-empty      |
