@@ -134,6 +134,169 @@ Most RNA-seq folders have the following structure:
 
 ### RNASeq was done on 3 cell lines - Reh, NALM, RCH-ACV and 2 time points for all: D0 (48h post transduction) and D3 (5 days after transduction and 3 days after sorting)
 
-#28/07/16
-RehD0:
-1) two controls, empty and scrambled to check if scrambled and empty cause differential gene expression
+The Samples as I understand them:
+
+Day 0(48 hrs after transduction)
+
+
+├── REH-scr
+│   ├── replicate_1 ── fastq_raw 
+│   │                          ├─ Reh-scrambled_S8.R1.fastq.gz
+│   │                          └─ Reh-scrambled_S8.R2.fastq.gz
+│   ├── replicate_2 ── fastq_raw 
+│   │                          ├─ Rehscr_2.R1.fastq.gz
+│   │                          └─ Rehscr_2.R2.fastq.gz          
+│   └── replicate_3 ── fastq_raw 
+│                              ├─ Rehscr_3.R1.fastq.gz
+│                              └─ Rehscr_3.R2.fastq.gz             
+├── REH-3
+│   ├── replicate_1 ── fastq_raw 
+│   │                          ├─ Reh3_3_1.R1.fastq.gz
+│   │                          └─ Reh3_3_1.R2.fastq.gz
+│   ├── replicate_2 ── fastq_raw 
+│   │                          ├─ Reh3_3_2.R1.fastq.gz
+│   │                          └─ Reh3_3_2.R2.fastq.gz       
+│   └── replicate_3 ── fastq_raw 
+│                              ├─ Reh3_3_3.R1.fastq.gz
+│                              └─ Reh3_3_3.R2.fastq.gz
+├── REH-58
+│   ├── replicate_1 ── fastq_raw 
+│   │                          ├─ Reh-58_S11.R1.fastq.gz
+│   │                          └─ Reh-58_S11.R2.fastq.gz
+│   ├── replicate_2 ── fastq_raw 
+│   │                          ├─ Reh58_2.R1.fastq.gz
+│   │                          └─ Reh58_2.R2.fastq.gz   
+│   └── replicate_3 ── fastq_raw 
+│                              ├─ Reh58_3.R1.fastq.gz
+│                              └─ Reh58_3.R2.fastq.gz
+│── REH-19
+│   ├── replicate_1 ── fastq_raw 
+│   │                          ├─ Reh-19_S10.R1.fastq.gz
+│   │                          └─ Reh-19_S10.R2.fastq.gz
+│   ├── replicate_2 ── fastq_raw 
+│   │                          ├─ Reh19_2.R1.fastq.gz
+│   │                          └─ Reh19_2.R2.fastq.gz       
+│   └── replicate_3 ── fastq_raw 
+│                              ├─ Reh19_3.R1.fastq.gz
+│                              └─ Reh19_3.R2.fastq.gz
+│── REH-empty
+│   ├── replicate_1 ── fastq_raw 
+│   │                          ├─ Reh-empty_S7.R1.fastq.gz
+│   │                          └─ Reh-empty_S7.R2.fastq.gz
+│   ├── replicate_2 ── fastq_raw 
+│   │                          ├─ Rehe_2.R1.fastq.gz
+│   │                          └─ Rehe_2.R2.fastq.gz       
+│   └── replicate_3 ── fastq_raw 
+│                              ├─ Rehe_3.R1.fastq.gz
+│                              └─ Rehe_3.R2.fastq.gz
+│── REH-12
+│   ├── replicate_1 ── fastq_raw 
+│   │                          ├─ Reh-12_S9.R1.fastq.gz
+│   │                          └─ Reh-12_S9.R2.fastq.gz
+│   ├── replicate_2 ── fastq_raw 
+│   │                          ├─ Reh12_2.R1.fastq.gz
+│   │                          └─ Reh12_2.R2.fastq.gz       
+│   └── replicate_3 ── fastq_raw 
+│                              ├─ Reh12_3.R1.fastq.gz
+│                              └─ Reh12_3.R2.fastq.gz
+│── NALM-scr
+│   ├── replicate_1 ── fastq_raw 
+│   │                          ├─ Nalm_1_scr.R1.fastq.gz
+│   │                          └─ Nalm_1_scr.R2.fastq.gz
+│   ├── replicate_2 ── fastq_raw 
+│   │                          ├─ Nalm_2_scr.R1.fastq.gz
+│   │                          └─ Nalm_2_scr.R2.fastq.gz     
+│   └── replicate_3 ── fastq_raw 
+│                              ├─ Nalm_3_scr.R1.fastq.gz
+│                              └─ Nalm_3_scr.R2.fastq.gz
+│── NALM-19
+│   ├── replicate_1 ── fastq_raw 
+│   │                          ├─ Nalm_1_19.R1.fastq.gz
+│   │                          └─ Nalm_1_19.R2.fastq.gz
+│   ├── replicate_2 ── fastq_raw 
+│   │                          ├─ Nalm_2_19.R1.fastq.gz
+│   │                          └─ Nalm_2_19.R2.fastq.gz    
+│   └── replicate_3 ── fastq_raw 
+│                              ├─ Nalm_3_19.R1.fastq.gz
+│                              └─ Nalm_3_19.R2.fastq.gz
+│── NALM-3
+│   ├── replicate_1 ── fastq_raw 
+│   │                          ├─ Nalm_1_3_3.R1.fastq.gz
+│   │                          └─ Nalm_1_3_3.R2.fastq.gz
+│   ├── replicate_2 ── fastq_raw 
+│   │                          ├─ Nalm_2_3_3.R1.fastq.gz
+│   │                          └─ Nalm_2_3_3.R2.fastq.gz
+│   └── replicate_3 ── fastq_raw 
+│                              ├─ Nalm_3_3_3.R1.fastq.gz
+│                              └─ Nalm_3_3_3.R2.fastq.gz
+└── NALM-58
+    ├── replicate_1 ── fastq_raw 
+    │                          ├─ Nalm_1_58.R1.fastq.gz
+    │                          └─ Nalm_1_58.R2.fastq.gz
+    ├── replicate_2 ── fastq_raw 
+    │                          ├─ Nalm_2_58.R1.fastq.gz
+    │                          └─ Nalm_2_58.R2.fastq.gz
+    └── replicate_3 ── fastq_raw 
+                                ├─ Nalm_3_58.R1.fastq.gz
+                                └─ Nalm_3_58.R2.fastq.gz
+
+
+| Reh-scrambled | Reh-empty      |
+|---------------|----------------|
+| Reh-19        | Reh-scrambled  |
+| Reh-3         | Reh-scrambled  |
+| Reh-58        | Reh-scrambled  |
+| Nalm-19       | Naml-scrambled |
+| Nalm-3        | Nalm-Scrambled |
+| Nalm-58       | Nalm-Scrambled |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
