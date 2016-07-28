@@ -236,8 +236,8 @@ Day 0(48 hrs after transduction)
      │                          ├─ Nalm_2_58.R1.fastq.gz    
      │                          └─ Nalm_2_58.R2.fastq.gz    
      └── replicate_3 ── fastq_raw     
-                                 ├─ Nalm_3_58.R1.fastq.gz    
-                                 └─ Nalm_3_58.R2.fastq.gz   
+                                ├─ Nalm_3_58.R1.fastq.gz    
+                                └─ Nalm_3_58.R2.fastq.gz   
 ```
 
 | Reh-scrambled | Reh-empty      |
