@@ -240,8 +240,9 @@ Day 0(48 hrs after transduction)
                                 └─ Nalm_3_58.R2.fastq.gz   
 ```
 
-| Reh-scrambled | Reh-empty      |
+| Sample 1      | Sample 2       |
 |---------------|----------------|
+| Reh-scrambled | Reh-empty      |
 | Reh-19        | Reh-scrambled  |
 | Reh-3         | Reh-scrambled  |
 | Reh-58        | Reh-scrambled  |
