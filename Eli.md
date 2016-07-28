@@ -129,3 +129,11 @@ Most RNA-seq folders have the following structure:
 - cufflink_isoform: transcript expression level results for each input file
 - expression_matrix: combined results of expression results (gene, isoforms or both)
 - DEGs: expression comparison with DESeq2. Software: featureCounts from Rsubread + DESeq2 on Legion
+
+
+
+### RNASeq was done on 3 cell lines - Reh, NALM, RCH-ACV and 2 time points for all: D0 (48h post transduction) and D3 (5 days after transduction and 3 days after sorting)
+
+#28/07/16
+RehD0:
+1) two controls, empty and scrambled to check if scrambled and empty cause differential gene expression
