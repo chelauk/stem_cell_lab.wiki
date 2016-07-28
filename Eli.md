@@ -134,6 +134,11 @@ Most RNA-seq folders have the following structure:
 
 ### RNASeq was done on 3 cell lines - Reh, NALM, RCH-ACV and 2 time points for all: D0 (48h post transduction) and D3 (5 days after transduction and 3 days after sorting)
 
+
+all files taken from:
+```
+ Dapeng/standard_result_files/projects/Elitza_final_backup/raw_fastq/
+```
 The Samples as I understand them:
 
 Day 0(48 hrs after transduction)
